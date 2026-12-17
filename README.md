@@ -40,7 +40,6 @@
 
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/luanAnders0n/luanAnders0n/output/snake.svg" alt="Snake animation" />
 
 ###
 
